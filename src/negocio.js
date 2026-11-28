@@ -10,7 +10,7 @@ export const NEGOCIO = {
   // y todas sus direcciones llevan noindex para que Google no indexe la dirección técnica.
   // lacarautomoviles.es sigue en Arbicars: se pone aquí el día que se conecte el dominio, no antes.
   dominio: '',
-  provisional: 'https://lacar.vercel.app',
+  provisional: 'https://lacar-automoviles.vercel.app',
 
   telefono: '+34602622790',
   telefonoBonito: '602 62 27 90',
