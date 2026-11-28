@@ -3,7 +3,7 @@
 Web del concesionario **LACAR Automóviles** (Alaquàs, València), con su panel de administración en `/admin`. Sale de la
 **plantilla de concesionarios de NeumorStudio** (NeumorStudio/hrcar, el mismo código que H & R Car y LIDIAUTO); los
 textos, el logo, las fotos y el stock inicial vienen de su web de Arbicars. De momento sin dominio: se ve en
-**lacar.vercel.app** (con `noindex`). `lacarautomoviles.es` sigue en Arbicars y no se toca hasta que se decida.
+**lacar-automoviles.vercel.app** (con `noindex`). `lacarautomoviles.es` sigue en Arbicars y no se toca hasta que se decida.
 
 ## Qué cambia de un cliente a otro
 
